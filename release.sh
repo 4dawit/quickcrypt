@@ -35,7 +35,7 @@ $PREFIX git checkout build.zig.zon
 
 # Homebrew release
 
-URL="https://github.com/dawitalemu4/quickcrypt/archive/refs/tags/${VERSION}.tar.gz"
+URL="https://github.com/4dawit/quickcrypt/archive/refs/tags/${VERSION}.tar.gz"
 curl -L -o tmp.tgz "$URL"
 SHA="$(sha256sum < tmp.tgz | awk '{ print $1 }')"
 rm tmp.tgz

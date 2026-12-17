@@ -8,7 +8,7 @@ The release process consists of a handful of tasks:
 3. Creates a release in GitHub, uploads the binaries, and creates provisional release notes (in the form of a change log).
 4. Submits a PR to update the [Homebrew](https://brew.sh) recipe with the latest version.
 
-Most of this is automated via a script in this same directory. The main thing you will need is a GitHub personal access token, which will be used for creating the release in GitHub (so you need write access to the dawitalemu4/fuzzit repo) and to open a Homebrew pull request.
+Most of this is automated via a script in this same directory. The main thing you will need is a GitHub personal access token, which will be used for creating the release in GitHub (so you need write access to the 4dawit/fuzzit repo) and to open a Homebrew pull request.
 
 
 ## Creating a new release
@@ -55,7 +55,7 @@ The last step is to update the Homebrew recipe to use the latest version. First,
 
 ```sh
 # download the source archive from GitHub
-URL=https://github.com/dawitalemu4/fuzzit/archive/refs/tags/v2.3.4.tar.gz
+URL=https://github.com/4dawit/fuzzit/archive/refs/tags/v2.3.4.tar.gz
 curl -L -o tmp.tgz $URL
 # and compute the SHA
 SHA="$(sha256sum < tmp.tgz | awk '{ print $1 }')"
